@@ -1,0 +1,27 @@
+seed: 42
+universe:
+  - AAPL
+  - MSFT
+  - GOOGL
+  - AMZN
+  - NVDA
+  - META
+  - JPM
+  - XOM
+  - JNJ
+  - PG
+  - KO
+  - CAT
+  - HD
+  - TSLA
+benchmark: "^GSPC"
+vix: "^VIX"
+start_date: "2015-01-01"
+end_date: "today"
+test_size: 0.15
+val_size: 0.15
+sequence_length: 60
+horizon: 1
+risk_free_rate: 0.04
+per_asset_cap: 0.30
+random_state: 42
