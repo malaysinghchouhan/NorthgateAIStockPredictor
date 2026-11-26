@@ -1,0 +1,181 @@
+{
+  "generated": "2026-11-26T11:40:31.260867",
+  "reports": [
+    {
+      "ticker": "AAPL",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 2,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "MSFT",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 4,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "GOOGL",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 5,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "AMZN",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 5,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "NVDA",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 8,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "META",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 8,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "JPM",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 4,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "XOM",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 1,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "JNJ",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 5,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "PG",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 2,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "KO",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 4,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "CAT",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 3,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "HD",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 1,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "TSLA",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 1,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "^GSPC",
+      "rows_in": 2993,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 0,
+      "outliers_flagged": 4,
+      "rows_dropped_no_price": 1,
+      "rows_out": 3105,
+      "gaps_remaining": 0,
+      "missing_pct": 0.03
+    },
+    {
+      "ticker": "^VIX",
+      "rows_in": 2995,
+      "rows_after_reindex": 3106,
+      "invariant_violations": 2,
+      "outliers_flagged": 5,
+      "rows_dropped_no_price": 3,
+      "rows_out": 3103,
+      "gaps_remaining": 0,
+      "missing_pct": 0.1
+    }
+  ]
+}
